@@ -2,8 +2,9 @@
 
 Curious product manager in Seattle. I build small AI tools that run on your own computer, and I publish how well they work, including where they fall short.
 
-## AI workflows and RAG
+## AI agents, workflows and RAG
 
+- **[helpdesk-agent](https://github.com/Overhere01/helpdesk-agent)**: an IT help-desk agent that picks its own next step: search the guides, look up a ticket or draft a new one. A person approves every ticket. It handled 20 of 24 test requests correctly.
 - **[citewise](https://github.com/Overhere01/citewise)**: ask questions about your PDFs and get answers that cite the page. It says so when the documents don't cover a question, and it runs as an MCP server for Claude and other clients.
 - **[llm-jury](https://github.com/Overhere01/llm-jury)**: three local models score each AI answer, and a person reviews the ones they split on. Checked against 50 hand-labelled answers; results are preliminary.
 - **[rag-injection-sandbox](https://github.com/Overhere01/rag-injection-sandbox)**: hides attack instructions in documents, then measures which guardrails stop them from hijacking a RAG app.
