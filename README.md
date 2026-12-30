@@ -21,5 +21,6 @@ Curious product manager in Seattle. I build small AI tools that run on your own 
 ## Apps
 
 - **[nutrition-label-checker](https://github.com/Overhere01/nutrition-label-checker)**: checks a photo of a US nutrition label against simple grain, sugar and calorie rules. [Try it in your browser](https://overhere01.github.io/nutrition-label-checker/).
+- **[kidney-result-explainer](https://github.com/Overhere01/kidney-result-explainer)**: shows why the same kidney blood test means different things by age and sex, and how exact the result is. For learning, not diagnosis. [Try it in your browser](https://overhere01.github.io/kidney-result-explainer/).
 
 [LinkedIn](https://www.linkedin.com/in/davidnesbitt/)
