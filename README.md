@@ -9,6 +9,7 @@ Curious product manager in Seattle. I build small AI tools that run on your own 
 - **[citewise](https://github.com/Overhere01/citewise)**: ask questions about your PDFs and get answers that cite the page. It says so when the documents don't cover a question, and it runs as an MCP server for Claude and other clients.
 - **[llm-jury](https://github.com/Overhere01/llm-jury)**: three local models score each AI answer, and a person reviews the ones they split on. Checked against 50 hand-labelled answers; results are preliminary.
 - **[rag-injection-sandbox](https://github.com/Overhere01/rag-injection-sandbox)**: hides attack instructions in documents, then measures which guardrails stop them from hijacking a RAG app.
+- **[health-calc-mcp](https://github.com/Overhere01/health-calc-mcp)**: health calculators as MCP tools, tested on local models with and without them. An 8B model went from 27 to 40 correct out of 40; a weaker one still missed 13.
 
 ## Computer vision
 
